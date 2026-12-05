@@ -179,6 +179,8 @@ def main() -> int:
         print("[commit] WARNING: validator skipped")
 
     # ── pre-commit build step (injected by holography if JSX/React detected)
+    # CSS/JS URLs carry a content hash (?v=…) so browsers never mix new HTML with cached old CSS/JS.
+    run(["python3", "tools/asset_versions.py"])
 
     # ── 3. test gate
     if not run_tests():
