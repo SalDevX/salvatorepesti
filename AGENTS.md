@@ -9,7 +9,7 @@
 | Task | Read this file |
 |------|----------------|
 | ALL tasks — entry point (read first) | `agents/dispatcher.prompt` |
-| Edit `index.html`, `css/`, `js/`, `_headers`, `_redirects`, `wrangler.toml`, `.gitignore` | `agents/html-agent.prompt` |
+| Edit `public/index.html`, `public/css/`, `public/js/`, `public/_headers`, `public/_redirects`, `wrangler.toml`, `.gitignore` | `agents/html-agent.prompt` |
 | Edit `tools/validator.py`, `tools/validator_rules.py`, `tools/meta_controller.py`, `bin/` | `agents/tooling-agent.prompt` |
 | Doc sync after commit / MEMORY.md / MEMORY_MAP.md | `agents/memory-keeper.prompt` |
 | Security review — auth, I/O, external scripts, credentials | `agents/security-engineer.prompt` |
@@ -35,6 +35,7 @@ Cross-agent task: read both relevant prompt files. No others.
 ## Global invariants — apply to every task, every agent
 
 **Hard rules — never break:**
+- Only `public/` is deployed to Cloudflare Pages — never place docs, prompts, memory, logs or tooling inside it (guarded by `tests/smoke_test.py` §10)
 - Never modify god nodes without declaring in task description: `salvatorepesti.com — Personal Portfolio Site` (index.html, 29 edges), `Cloudflare Ecosystem` (index.html + _headers, 5 edges), `Edge Infrastructure` (index.html + _headers + wrangler.toml, 4 edges)
 - Run `graphify update .` after every code change (zero API cost — AST only)
 

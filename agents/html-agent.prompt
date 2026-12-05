@@ -9,15 +9,18 @@
 
 You may ONLY modify:
 ```
-index.html
-css/main.css
-css/fonts.css
-js/main.js
-_headers
-_redirects
+public/index.html
+public/css/main.css
+public/css/fonts.css
+public/js/main.js
+public/_headers
+public/_redirects
 wrangler.toml
 .gitignore
 ```
+
+Only `public/` is deployed (`pages_build_output_dir = "public"`). Never put docs, prompts,
+logs or tooling inside `public/` — everything in it is served on salvatorepesti.com.
 
 Do NOT touch:
 - `tools/` — owned by @tooling-agent
