@@ -245,7 +245,7 @@ def test_csp_not_weakened_in_headers():
 # 10. Deploy surface — only public/ is published
 # ---------------------------------------------------------------------------
 
-PUBLIC_ALLOWED_TOP = {"index.html", "css", "js", "assets", "_headers", "_redirects",
+PUBLIC_ALLOWED_TOP = {"index.html", "404.html", "css", "js", "fonts", "assets", "_headers", "_redirects",
                       "favicon.svg", "favicon.ico", "robots.txt", "sitemap.xml"}
 
 
@@ -266,3 +266,32 @@ def test_public_dir_holds_only_site_files():
     assert not unexpected, f"non-site files in public/ would be published: {unexpected}"
     leaked = sorted(str(p.relative_to(public)) for p in public.rglob("*.md"))
     assert not leaked, f"markdown in public/ would be published: {leaked}"
+
+
+# ---------------------------------------------------------------------------
+# 11. Privacy + hardening — no third-party font requests, strict framing
+# ---------------------------------------------------------------------------
+
+def test_no_google_fonts_requests():
+    public = PROJECT_ROOT / "public"
+    for f in [public / "index.html", public / "404.html", public / "css" / "fonts.css", public / "_headers"]:
+        text = f.read_text()
+        assert "fonts.googleapis.com" not in text and "fonts.gstatic.com" not in text, f.name
+
+
+def test_self_hosted_fonts_present():
+    fonts = PROJECT_ROOT / "public" / "fonts"
+    assert (fonts / "Geist-Variable.woff2").exists()
+    assert (fonts / "GeistMono-Variable.woff2").exists()
+    assert (fonts / "OFL.txt").exists()
+
+
+def test_framing_denied_everywhere():
+    headers = (PROJECT_ROOT / "public" / "_headers").read_text()
+    assert "X-Frame-Options: DENY" in headers
+    assert "frame-ancestors 'none'" in headers
+    assert "Cross-Origin-Opener-Policy: same-origin" in headers
+
+
+def test_404_page_exists():
+    assert (PROJECT_ROOT / "public" / "404.html").exists()
