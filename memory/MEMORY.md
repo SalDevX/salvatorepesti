@@ -59,6 +59,7 @@ git push origin main
 
 | Date | What | File |
 |------|------|------|
+| 2026-12-05 | content: portfolio refresh — Available now; stack line adds Python; Case 01 chip TypeScript→JavaScript + FileMaker Bridge; new cases SAMBAL, devOS, OTR Wave Lab, llm-context-router (7 total, renumbered); all `href="#"` replaced with real links | index.html |
 | 2026-12-05 | content: Case 03 reel-engine metrics corrected per owner — "500 hrs shipped · daily / Ongoing" → 1-month live trial, ~12 one-minute videos/night, fully automated | index.html |
 | 2026-05-24 | feat: tools/validator.py — removed_lines_for_file(diff, filename) added; file-scoped removed lines extractor; injected into validator_rules.py module | tools/validator.py |
 | 2026-05-24 | fix: validator_rules.py — _rule_email_protection_intact() now uses removed_lines_for_file(diff, "index.html") instead of removed_lines(diff) — scoped to index.html only, prevents false positives | tools/validator_rules.py |
@@ -66,5 +67,4 @@ git push origin main
 | 2026-05-24 | test: add smoke test suite — 25 tests, all passing; covers validator rules 1-3, FailBlock parsing, MetaController retry, project structure invariants, index.html content guards; graph: 100 nodes / 146 edges; `_run_validator()` 10 edges + `_make_diff()` 9 edges new god nodes; MetaController bumped to 6 edges | tests/smoke_test.py |
 | 2026-05-24 | content: Case 01 title → "Edge infrastructure for a private luxury wholesale showroom"; description expanded with HttpOnly sessions, D1-backed credential management, R2 asset CDN, KV data layer; added `KV` and `Python` stack chips | index.html |
 | 2026-05-24 | feat: bin/commit now auto push+deploy — added `push_and_deploy()` (git push → npx wrangler pages deploy . --branch master); `--skip-deploy` flag added; solves stale cache on production after every commit | bin/commit |
-| 2026-05-24 | doc: tooling-agent.prompt — bin/commit added to OWNERSHIP block and COMMON TASKS; was missing despite being @tooling-agent's file | agents/tooling-agent.prompt |
 
