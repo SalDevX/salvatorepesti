@@ -59,6 +59,7 @@ git push origin main
 
 | Date | What | File |
 |------|------|------|
+| 2026-12-05 | fix(security): deploy only `public/` — site files moved to public/; wrangler.toml + bin/commit deploy `public`; validator rules + smoke tests repathed; +3 tests guard the deploy surface. Was publishing CLAUDE.md, memory/, agents/, tools/, tests/, logs/ | wrangler.toml, bin/commit, public/ |
 | 2026-12-05 | content: SAMBAL moved to Case 01 (latest, finished); Wave Lab marked released — 2025–2026, 1 year solo, DSP & plugin engineering (owner confirmed) | index.html |
 | 2026-12-05 | content: portfolio refresh — Available now; stack line adds Python; Case 01 chip TypeScript→JavaScript + FileMaker Bridge; new cases SAMBAL, devOS, OTR Wave Lab, llm-context-router (7 total, renumbered); all `href="#"` replaced with real links | index.html |
 | 2026-12-05 | content: Case 03 reel-engine metrics corrected per owner — "500 hrs shipped · daily / Ongoing" → 1-month live trial, ~12 one-minute videos/night, fully automated | index.html |
@@ -66,5 +67,4 @@ git push origin main
 | 2026-05-24 | fix: validator_rules.py — _rule_email_protection_intact() now uses removed_lines_for_file(diff, "index.html") instead of removed_lines(diff) — scoped to index.html only, prevents false positives | tools/validator_rules.py |
 | 2026-05-24 | fix: replace 4 generic validator rules (data.js, sftp, assets, mobile) with 3 project-specific rules — `_rule_no_inline_styles`, `_rule_email_protection_intact`, `_rule_csp_not_weakened`; graph: `files_touched_in_diff()` now 4 edges, `added_lines_for_file()` and `_rule_email_protection_intact()` new god nodes at 4 edges | tools/validator_rules.py |
 | 2026-05-24 | test: add smoke test suite — 25 tests, all passing; covers validator rules 1-3, FailBlock parsing, MetaController retry, project structure invariants, index.html content guards; graph: 100 nodes / 146 edges; `_run_validator()` 10 edges + `_make_diff()` 9 edges new god nodes; MetaController bumped to 6 edges | tests/smoke_test.py |
-| 2026-05-24 | content: Case 01 title → "Edge infrastructure for a private luxury wholesale showroom"; description expanded with HttpOnly sessions, D1-backed credential management, R2 asset CDN, KV data layer; added `KV` and `Python` stack chips | index.html |
 

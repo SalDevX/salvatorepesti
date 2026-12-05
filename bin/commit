@@ -133,7 +133,7 @@ def push_and_deploy() -> None:
     if r.returncode != 0:
         print("[commit] git push failed (non-fatal — deploy skipped)", file=sys.stderr)
         return
-    r = run(["npx", "wrangler", "pages", "deploy", ".", "--branch", "master",
+    r = run(["npx", "wrangler", "pages", "deploy", "public", "--branch", "master",
              "--commit-dirty=true"])
     if r.returncode != 0:
         print("[commit] wrangler deploy failed (non-fatal)", file=sys.stderr)

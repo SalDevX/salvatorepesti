@@ -74,20 +74,20 @@ def test_validator_empty_diff():
 # ---------------------------------------------------------------------------
 
 def test_rule1_fails_on_inline_style():
-    diff = _make_diff("index.html", ['<span style="color:red">text</span>'])
+    diff = _make_diff("public/index.html", ['<span style="color:red">text</span>'])
     code, out = _run_validator(diff)
     assert code == 1
     assert "Rule 1" in out
 
 
 def test_rule1_passes_on_class_attribute():
-    diff = _make_diff("index.html", ['<span class="ext-arrow">↗</span>'])
+    diff = _make_diff("public/index.html", ['<span class="ext-arrow">↗</span>'])
     code, out = _run_validator(diff)
     assert "Rule 1" not in out or "PASS" in out
 
 
 def test_rule1_only_fires_on_index_html():
-    diff = _make_diff("css/main.css", ['.foo { color: red; }'])
+    diff = _make_diff("public/css/main.css", ['.foo { color: red; }'])
     code, out = _run_validator(diff)
     assert "Rule 1" not in out or "PASS" in out
 
@@ -98,7 +98,7 @@ def test_rule1_only_fires_on_index_html():
 
 def test_rule2_fails_when_email_decode_removed():
     diff = _make_diff(
-        "index.html",
+        "public/index.html",
         ['<p>some new content</p>'],
         removed_lines=['<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>'],
     )
@@ -108,7 +108,7 @@ def test_rule2_fails_when_email_decode_removed():
 
 
 def test_rule2_passes_when_email_decode_untouched():
-    diff = _make_diff("index.html", ['<p>Updated bio copy.</p>'])
+    diff = _make_diff("public/index.html", ['<p>Updated bio copy.</p>'])
     code, out = _run_validator(diff)
     assert "Rule 2" not in out or "PASS" in out
 
@@ -118,21 +118,21 @@ def test_rule2_passes_when_email_decode_untouched():
 # ---------------------------------------------------------------------------
 
 def test_rule3_fails_on_unsafe_eval():
-    diff = _make_diff("_headers", ["  Content-Security-Policy: script-src 'self' 'unsafe-eval'"])
+    diff = _make_diff("public/_headers", ["  Content-Security-Policy: script-src 'self' 'unsafe-eval'"])
     code, out = _run_validator(diff)
     assert code == 1
     assert "Rule 3" in out
 
 
 def test_rule3_fails_on_wildcard_script_src():
-    diff = _make_diff("_headers", ["  Content-Security-Policy: script-src *"])
+    diff = _make_diff("public/_headers", ["  Content-Security-Policy: script-src *"])
     code, out = _run_validator(diff)
     assert code == 1
     assert "Rule 3" in out
 
 
 def test_rule3_passes_on_safe_csp_change():
-    diff = _make_diff("_headers", ["  Cache-Control: public, max-age=0, must-revalidate"])
+    diff = _make_diff("public/_headers", ["  Cache-Control: public, max-age=0, must-revalidate"])
     code, out = _run_validator(diff)
     assert "Rule 3" not in out or "PASS" in out
 
@@ -173,20 +173,20 @@ def test_metacontroller_escalates_to_human_on_rule2():
 # ---------------------------------------------------------------------------
 
 def test_index_html_exists():
-    assert (PROJECT_ROOT / "index.html").exists()
+    assert (PROJECT_ROOT / "public" / "index.html").exists()
 
 
 def test_css_files_exist():
-    assert (PROJECT_ROOT / "css" / "main.css").exists()
-    assert (PROJECT_ROOT / "css" / "fonts.css").exists()
+    assert (PROJECT_ROOT / "public" / "css" / "main.css").exists()
+    assert (PROJECT_ROOT / "public" / "css" / "fonts.css").exists()
 
 
 def test_js_main_exists():
-    assert (PROJECT_ROOT / "js" / "main.js").exists()
+    assert (PROJECT_ROOT / "public" / "js" / "main.js").exists()
 
 
 def test_headers_exists():
-    assert (PROJECT_ROOT / "_headers").exists()
+    assert (PROJECT_ROOT / "public" / "_headers").exists()
 
 
 def test_wrangler_toml_exists():
@@ -225,18 +225,44 @@ def test_validator_cli_is_runnable():
 # ---------------------------------------------------------------------------
 
 def test_email_protection_in_html():
-    html = (PROJECT_ROOT / "index.html").read_text()
+    html = (PROJECT_ROOT / "public" / "index.html").read_text()
     assert "email-decode.min.js" in html
 
 
 def test_no_inline_styles_in_html():
     import re
-    html = (PROJECT_ROOT / "index.html").read_text()
+    html = (PROJECT_ROOT / "public" / "index.html").read_text()
     matches = re.findall(r'\bstyle\s*=\s*["\']', html)
     assert not matches, f"Inline styles found: {matches}"
 
 
 def test_csp_not_weakened_in_headers():
-    headers = (PROJECT_ROOT / "_headers").read_text()
+    headers = (PROJECT_ROOT / "public" / "_headers").read_text()
     assert "unsafe-eval" not in headers
     assert "script-src *" not in headers
+
+# ---------------------------------------------------------------------------
+# 10. Deploy surface — only public/ is published
+# ---------------------------------------------------------------------------
+
+PUBLIC_ALLOWED_TOP = {"index.html", "css", "js", "assets", "_headers", "_redirects",
+                      "favicon.svg", "favicon.ico", "robots.txt", "sitemap.xml"}
+
+
+def test_wrangler_publishes_public_dir_only():
+    toml = (PROJECT_ROOT / "wrangler.toml").read_text()
+    assert 'pages_build_output_dir = "public"' in toml
+
+
+def test_bin_commit_deploys_public_dir_only():
+    src = (PROJECT_ROOT / "bin" / "commit").read_text()
+    assert '"pages", "deploy", "public"' in src
+    assert '"pages", "deploy", "."' not in src
+
+
+def test_public_dir_holds_only_site_files():
+    public = PROJECT_ROOT / "public"
+    unexpected = sorted(p.name for p in public.iterdir() if p.name not in PUBLIC_ALLOWED_TOP)
+    assert not unexpected, f"non-site files in public/ would be published: {unexpected}"
+    leaked = sorted(str(p.relative_to(public)) for p in public.rglob("*.md"))
+    assert not leaked, f"markdown in public/ would be published: {leaked}"
