@@ -322,3 +322,27 @@ def test_gallery_dialog_wired():
     assert 'data-gallery-open="gal-sambal"' in html
     js = (PROJECT_ROOT / "public" / "js" / "main.js").read_text()
     assert "dialog.gal" in js
+
+
+# ---------------------------------------------------------------------------
+# 13. Cache busting — CSS/JS URLs carry the current content hash
+# ---------------------------------------------------------------------------
+
+def test_css_js_versions_match_file_contents():
+    import subprocess, sys
+    r = subprocess.run([sys.executable, str(PROJECT_ROOT / "tools" / "asset_versions.py"), "--check"], capture_output=True, text=True)
+    assert r.returncode == 0, r.stdout + r.stderr
+
+
+def test_every_css_js_reference_is_versioned():
+    import re
+    for page in (PROJECT_ROOT / "public").glob("*.html"):
+        html = page.read_text()
+        bare = re.findall(r'(?:href|src)="(/?(?:css|js)/[^"?]+\.(?:css|js))"', html)
+        assert not bare, f"{page.name}: unversioned {bare}"
+
+
+def test_long_cache_only_with_versioned_urls():
+    headers = (PROJECT_ROOT / "public" / "_headers").read_text()
+    assert "/css/*\n  Cache-Control: public, max-age=31536000, immutable" in headers
+    assert "/js/*\n  Cache-Control: public, max-age=31536000, immutable" in headers
