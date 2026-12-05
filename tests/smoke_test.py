@@ -295,3 +295,30 @@ def test_framing_denied_everywhere():
 
 def test_404_page_exists():
     assert (PROJECT_ROOT / "public" / "404.html").exists()
+
+
+# ---------------------------------------------------------------------------
+# 12. Case galleries — every referenced media file ships, and the CSP allows video
+# ---------------------------------------------------------------------------
+
+def test_gallery_media_files_exist():
+    import re
+    public = PROJECT_ROOT / "public"
+    html = (public / "index.html").read_text()
+    refs = set(re.findall(r'(?:src|data-src|poster)="(assets/[^"]+)"', html))
+    assert refs, "no gallery media referenced"
+    missing = sorted(r for r in refs if not (public / r).exists())
+    assert not missing, f"missing media: {missing}"
+
+
+def test_csp_allows_self_hosted_video_only():
+    headers = (PROJECT_ROOT / "public" / "_headers").read_text()
+    assert "media-src 'self';" in headers
+
+
+def test_gallery_dialog_wired():
+    html = (PROJECT_ROOT / "public" / "index.html").read_text()
+    assert 'id="gal-sambal"' in html
+    assert 'data-gallery-open="gal-sambal"' in html
+    js = (PROJECT_ROOT / "public" / "js" / "main.js").read_text()
+    assert "dialog.gal" in js
