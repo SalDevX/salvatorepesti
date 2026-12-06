@@ -47,7 +47,7 @@ No prose preamble or postamble.
 ## PROJECT CONTEXT
 
 Multi-file HTML portfolio for Salvatore Pesti (independent engineer, Bali, WITA UTC+8).
-Deployed via Cloudflare Pages on `git push origin main`. No build step. No asset pipeline.
+Deployed by .github/workflows/deploy.yml on push to master (smoke tests → wrangler pages deploy public).
 
 Structure:
 - `index.html` — markup only, references external CSS and JS

@@ -42,14 +42,14 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1796529731.3349085,
-    "seen": 1796529731.8928678,
+    "mtime": 1796530660.9809318,
+    "seen": 1796530671.1037135,
     "ast_hash": "3d0c2d75fa810da9dcccee6adf7825c6",
     "semantic_hash": ""
   },
   "memory/MEMORY_MAP.md": {
-    "mtime": 1796529731.3347437,
-    "seen": 1796529731.8928792,
+    "mtime": 1796530660.9875815,
+    "seen": 1796530671.1037226,
     "ast_hash": "02c65870668bbdd2e3de5955a52fd823",
     "semantic_hash": ""
   },
@@ -60,15 +60,15 @@
     "semantic_hash": ""
   },
   "memory/MEMORY.md": {
-    "mtime": 1796529731.3345022,
-    "seen": 1796529731.892875,
-    "ast_hash": "80305507ac6cc7fcdfbb01d93625a484",
+    "mtime": 1796530670.5647407,
+    "seen": 1796530671.1037192,
+    "ast_hash": "a428ca03ab763feb001c08d0611068fb",
     "semantic_hash": ""
   },
   "memory/MEMORY_CHANGELOG.md": {
-    "mtime": 1796529731.3350685,
-    "seen": 1796529731.8928773,
-    "ast_hash": "953c9dc22f51f63d70e36e489e0eaa8b",
+    "mtime": 1796530662.2179098,
+    "seen": 1796530671.1037207,
+    "ast_hash": "f3bfd2a89aa4796e1c2aba9f43d348d8",
     "semantic_hash": ""
   },
   ".claude/settings.json": {
@@ -126,14 +126,14 @@
     "semantic_hash": ""
   },
   "email-signature.html": {
-    "mtime": 1780638945.9739919,
-    "seen": 1796529370.9836705,
+    "mtime": 1796529810.4773612,
+    "seen": 1796530671.1037173,
     "ast_hash": "d10657371bb4a3b5528c83edabfe4e7e",
     "semantic_hash": ""
   },
   "public/404.html": {
-    "mtime": 1796529556.69605,
-    "seen": 1796529560.912722,
+    "mtime": 1796529810.478656,
+    "seen": 1796530671.1037261,
     "ast_hash": "af3f412fd2097e8a6fc07323807885b5",
     "semantic_hash": ""
   },
@@ -144,8 +144,8 @@
     "semantic_hash": ""
   },
   "public/index.html": {
-    "mtime": 1796529556.6958113,
-    "seen": 1796529560.9127285,
+    "mtime": 1796530660.9875815,
+    "seen": 1796530671.1037297,
     "ast_hash": "0a51067ca43ae39474a7367eea04b93e",
     "semantic_hash": ""
   },
@@ -264,15 +264,21 @@
     "semantic_hash": ""
   },
   "public/assets/icons/apple-touch-icon.png": {
-    "mtime": 1796529547.4795964,
-    "seen": 1796529560.9127321,
+    "mtime": 1796529810.478656,
+    "seen": 1796530671.1037314,
     "ast_hash": "5902a7d5ea1e1b8c616b308765a4625e",
     "semantic_hash": ""
   },
   "public/favicon.svg": {
-    "mtime": 1796529547.3442168,
-    "seen": 1796529560.9127696,
+    "mtime": 1796529810.478656,
+    "seen": 1796530671.1037607,
     "ast_hash": "ad6408a59a87e740ae7034e73a222b9c",
+    "semantic_hash": ""
+  },
+  ".github/workflows/deploy.yml": {
+    "mtime": 1796530662.1242292,
+    "seen": 1796530671.1037107,
+    "ast_hash": "f8931a121900ea5593f757546d13c94e",
     "semantic_hash": ""
   }
 }
