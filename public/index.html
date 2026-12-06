@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
 <link rel="preload" href="fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="css/fonts.css?v=6fadb3bd" />
-<link rel="stylesheet" href="css/main.css?v=c65a94e7" />
+<link rel="stylesheet" href="css/main.css?v=5a60403e" />
 </head>
 <body>
 
@@ -192,9 +192,13 @@
         <!-- CASE 02 -->
         <article class="case reveal">
           <div class="case-frame">
-            <div class="ph"></div>
-            <span class="ph-label">showroom.jpg</span>
-            <span class="ph-corner">real client · private</span>
+            <button type="button" class="case-media" data-gallery-open="gal-showroom" aria-haspopup="dialog"
+              aria-label="Open the showroom tour: 12 screens, screen recordings and architecture">
+              <img src="assets/work/showroom/2026-12/cover.webp" width="1600" height="1000" loading="lazy" decoding="async"
+                alt="The showroom catalogue, the admin globe of buyers and the phone view, shown with a fictional demo brand" />
+              <span class="case-media-cta"><span class="play" aria-hidden="true"></span>Tour the showroom &middot; 12 screens</span>
+            </button>
+            <span class="ph-corner ph-corner-pill">real client · private</span>
           </div>
           <div class="case-info">
             <div class="case-num">
@@ -229,6 +233,7 @@
               <div><dt>Sector</dt><dd>Luxury goods &middot; B2B wholesale</dd></div>
               <div><dt>Stack</dt><dd>Cloudflare edge &middot; Python</dd></div>
             </dl>
+            <button type="button" class="case-link case-link-btn" data-gallery-open="gal-showroom" aria-haspopup="dialog">Tour the showroom →</button>
           </div>
         </article>
 
@@ -547,6 +552,89 @@
           <li><button type="button" class="gal-thumb" data-goto="9" aria-label="Show 10: An admin panel for the chef"><img data-src="assets/work/sambal/2026-12/admin.webp" width="44" height="95" alt="" /></button></li>
     </ol>
     <p class="gal-note">Recorded on the real app with a fictional demo kitchen: no real staff, pay or supplier data.</p>
+  </div>
+</dialog>
+
+<dialog id="gal-showroom" class="gal" aria-labelledby="gal-showroom-title">
+  <div class="gal-panel">
+    <header class="gal-head">
+      <div>
+        <p class="gal-kicker">Case 02 &middot; showroom tour</p>
+        <h2 id="gal-showroom-title" class="gal-title">A private wholesale showroom</h2>
+      </div>
+      <button type="button" class="gal-close" data-gallery-close aria-label="Close the showroom tour">✕</button>
+    </header>
+    <div class="gal-body">
+      <ol class="gal-track" aria-live="polite">
+          <li class="gal-slide gal-slide--wide" data-kind="img" aria-roledescription="slide" aria-label="1 of 12: Invite-only from the first screen">
+            <div class="gal-screen"><img data-src="assets/work/showroom/2026-12/login.webp" width="1600" height="1000" alt="Invite-only from the first screen" decoding="async" /></div>
+            <div class="gal-cap"><span class="gal-step">01 / 12</span><h3>Invite-only from the first screen</h3><p>Boutiques sign in with a password or a one-tap email link. Anyone else can only request access: there is no public catalogue to browse.</p></div>
+          </li>
+          <li class="gal-slide gal-slide--wide" data-kind="video" aria-roledescription="slide" aria-label="2 of 12: Live stock, filtered the way buyers shop">
+            <div class="gal-screen"><video data-src="assets/work/showroom/2026-12/catalogue.mp4" poster="assets/work/showroom/2026-12/catalogue-poster.webp" width="1280" height="800" muted loop playsinline preload="none" aria-label="Screen recording: Live stock, filtered the way buyers shop"></video></div>
+            <div class="gal-cap"><span class="gal-step">02 / 12 &middot; screen recording</span><h3>Live stock, filtered the way buyers shop</h3><p>After sign-in the whole collection loads with live stock and wholesale prices. The category, style, material and shape filters come straight from the inventory codes.</p></div>
+          </li>
+          <li class="gal-slide gal-slide--wide" data-kind="video" aria-roledescription="slide" aria-label="3 of 12: Build a wholesale order">
+            <div class="gal-screen"><video data-src="assets/work/showroom/2026-12/order.mp4" poster="assets/work/showroom/2026-12/order-poster.webp" width="1280" height="800" muted loop playsinline preload="none" aria-label="Screen recording: Build a wholesale order"></video></div>
+            <div class="gal-cap"><span class="gal-step">03 / 12 &middot; screen recording</span><h3>Build a wholesale order</h3><p>Open a piece, flip through its photos and set quantities against what is in stock. The running total stays at the bottom, and the summary is ready to send or save as a PDF.</p></div>
+          </li>
+          <li class="gal-slide" data-kind="img" aria-roledescription="slide" aria-label="4 of 12: The same showroom on a phone">
+            <div class="gal-phone"><img data-src="assets/work/showroom/2026-12/mobile.webp" width="780" height="1688" alt="The same showroom on a phone" decoding="async" /></div>
+            <div class="gal-cap"><span class="gal-step">04 / 12</span><h3>The same showroom on a phone</h3><p>A lighter catalogue file and a touch layout for buyers on the move, with the cart and filters one tap away.</p></div>
+          </li>
+          <li class="gal-slide gal-slide--wide" data-kind="video" aria-roledescription="slide" aria-label="5 of 12: Stock and photos, published in one click">
+            <div class="gal-screen"><video data-src="assets/work/showroom/2026-12/bridge.mp4" poster="assets/work/showroom/2026-12/bridge-poster.webp" width="1280" height="800" muted loop playsinline preload="none" aria-label="Screen recording: Stock and photos, published in one click"></video></div>
+            <div class="gal-cap"><span class="gal-step">05 / 12 &middot; screen recording</span><h3>Stock and photos, published in one click</h3><p>The studio double-clicks the bridge on its Mac. It reads the inventory exports, pulls every product photo out of the PDFs and publishes the catalogue. Replayed from a real run on the demo data.</p></div>
+          </li>
+          <li class="gal-slide gal-slide--wide" data-kind="img" aria-roledescription="slide" aria-label="6 of 12: Inside the inventory bridge">
+            <div class="gal-screen"><img data-src="assets/work/showroom/2026-12/arch-pipeline.webp" width="1600" height="1000" alt="Inside the inventory bridge" decoding="async" /></div>
+            <div class="gal-cap"><span class="gal-step">06 / 12</span><h3>Inside the inventory bridge</h3><p>Stock is worked out from the ledger, prices come from the master record, and a category that comes back empty stops the run before it can reach the shop.</p></div>
+          </li>
+          <li class="gal-slide gal-slide--wide" data-kind="img" aria-roledescription="slide" aria-label="7 of 12: Where the buyers are">
+            <div class="gal-screen"><img data-src="assets/work/showroom/2026-12/globe.webp" width="1600" height="1000" alt="Where the buyers are" decoding="async" /></div>
+            <div class="gal-cap"><span class="gal-step">07 / 12</span><h3>Where the buyers are</h3><p>The admin panel puts every boutique on a live globe, from the city of their last sign-in, with each one&#x27;s local time for scheduling.</p></div>
+          </li>
+          <li class="gal-slide gal-slide--wide" data-kind="video" aria-roledescription="slide" aria-label="8 of 12: Every order, one click away">
+            <div class="gal-screen"><video data-src="assets/work/showroom/2026-12/admin-orders.mp4" poster="assets/work/showroom/2026-12/admin-orders-poster.webp" width="1280" height="800" muted loop playsinline preload="none" aria-label="Screen recording: Every order, one click away"></video></div>
+            <div class="gal-cap"><span class="gal-step">08 / 12 &middot; screen recording</span><h3>Every order, one click away</h3><p>Order numbers are issued by the server. The studio opens an order to change its lines or status, resend the confirmation or write to the buyer.</p></div>
+          </li>
+          <li class="gal-slide gal-slide--wide" data-kind="img" aria-roledescription="slide" aria-label="9 of 12: Sales at a glance">
+            <div class="gal-screen"><img data-src="assets/work/showroom/2026-12/sales.webp" width="1600" height="1000" alt="Sales at a glance" decoding="async" /></div>
+            <div class="gal-cap"><span class="gal-step">09 / 12</span><h3>Sales at a glance</h3><p>Revenue by month, best sellers, top accounts and order status for any period, with growth and conversion views next to it.</p></div>
+          </li>
+          <li class="gal-slide gal-slide--wide" data-kind="video" aria-roledescription="slide" aria-label="10 of 12: Invite a new boutique">
+            <div class="gal-screen"><video data-src="assets/work/showroom/2026-12/invite.mp4" poster="assets/work/showroom/2026-12/invite-poster.webp" width="1280" height="800" muted loop playsinline preload="none" aria-label="Screen recording: Invite a new boutique"></video></div>
+            <div class="gal-cap"><span class="gal-step">10 / 12 &middot; screen recording</span><h3>Invite a new boutique</h3><p>Enter the buyer&#x27;s details, generate a password and send a branded invitation now or at their local time. Email templates are edited visually in the panel.</p></div>
+          </li>
+          <li class="gal-slide gal-slide--wide" data-kind="img" aria-roledescription="slide" aria-label="11 of 12: One Worker in front of everything">
+            <div class="gal-screen"><img data-src="assets/work/showroom/2026-12/arch-system.webp" width="1600" height="1000" alt="One Worker in front of everything" decoding="async" /></div>
+            <div class="gal-cap"><span class="gal-step">11 / 12</span><h3>One Worker in front of everything</h3><p>Pages, sign-in, orders and email all run through one Cloudflare Worker, with D1 for records, KV for the gated catalogue and R2 for photos.</p></div>
+          </li>
+          <li class="gal-slide gal-slide--wide" data-kind="img" aria-roledescription="slide" aria-label="12 of 12: Access is earned, one step at a time">
+            <div class="gal-screen"><img data-src="assets/work/showroom/2026-12/arch-access.webp" width="1600" height="1000" alt="Access is earned, one step at a time" decoding="async" /></div>
+            <div class="gal-cap"><span class="gal-step">12 / 12</span><h3>Access is earned, one step at a time</h3><p>An invitation, hashed passwords or single-use links, HttpOnly sessions, a catalogue that is never a public file, and a strict content security policy on every response.</p></div>
+          </li>
+      </ol>
+      <div class="gal-nav">
+        <button type="button" class="gal-arrow" data-gallery-prev aria-label="Previous screen">←</button>
+        <button type="button" class="gal-arrow" data-gallery-next aria-label="Next screen">→</button>
+      </div>
+    </div>
+    <ol class="gal-thumbs" aria-label="All screens">
+          <li><button type="button" class="gal-thumb gal-thumb--wide" data-goto="0" aria-label="Show 1: Invite-only from the first screen"><img data-src="assets/work/showroom/2026-12/login.webp" width="80" height="50" alt="" /></button></li>
+          <li><button type="button" class="gal-thumb gal-thumb--wide" data-goto="1" aria-label="Show 2: Live stock, filtered the way buyers shop"><img data-src="assets/work/showroom/2026-12/catalogue-poster.webp" width="80" height="50" alt="" /></button></li>
+          <li><button type="button" class="gal-thumb gal-thumb--wide" data-goto="2" aria-label="Show 3: Build a wholesale order"><img data-src="assets/work/showroom/2026-12/order-poster.webp" width="80" height="50" alt="" /></button></li>
+          <li><button type="button" class="gal-thumb" data-goto="3" aria-label="Show 4: The same showroom on a phone"><img data-src="assets/work/showroom/2026-12/mobile.webp" width="44" height="95" alt="" /></button></li>
+          <li><button type="button" class="gal-thumb gal-thumb--wide" data-goto="4" aria-label="Show 5: Stock and photos, published in one click"><img data-src="assets/work/showroom/2026-12/bridge-poster.webp" width="80" height="50" alt="" /></button></li>
+          <li><button type="button" class="gal-thumb gal-thumb--wide" data-goto="5" aria-label="Show 6: Inside the inventory bridge"><img data-src="assets/work/showroom/2026-12/arch-pipeline.webp" width="80" height="50" alt="" /></button></li>
+          <li><button type="button" class="gal-thumb gal-thumb--wide" data-goto="6" aria-label="Show 7: Where the buyers are"><img data-src="assets/work/showroom/2026-12/globe.webp" width="80" height="50" alt="" /></button></li>
+          <li><button type="button" class="gal-thumb gal-thumb--wide" data-goto="7" aria-label="Show 8: Every order, one click away"><img data-src="assets/work/showroom/2026-12/admin-orders-poster.webp" width="80" height="50" alt="" /></button></li>
+          <li><button type="button" class="gal-thumb gal-thumb--wide" data-goto="8" aria-label="Show 9: Sales at a glance"><img data-src="assets/work/showroom/2026-12/sales.webp" width="80" height="50" alt="" /></button></li>
+          <li><button type="button" class="gal-thumb gal-thumb--wide" data-goto="9" aria-label="Show 10: Invite a new boutique"><img data-src="assets/work/showroom/2026-12/invite-poster.webp" width="80" height="50" alt="" /></button></li>
+          <li><button type="button" class="gal-thumb gal-thumb--wide" data-goto="10" aria-label="Show 11: One Worker in front of everything"><img data-src="assets/work/showroom/2026-12/arch-system.webp" width="80" height="50" alt="" /></button></li>
+          <li><button type="button" class="gal-thumb gal-thumb--wide" data-goto="11" aria-label="Show 12: Access is earned, one step at a time"><img data-src="assets/work/showroom/2026-12/arch-access.webp" width="80" height="50" alt="" /></button></li>
+    </ol>
+    <p class="gal-note">Recorded on the real showroom code with a fictional demo brand, Saltmarsh Atelier: no real client, buyers, products or prices.</p>
   </div>
 </dialog>
 
