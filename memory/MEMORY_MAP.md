@@ -1,6 +1,6 @@
 # salvatorepesti.com — MEMORY_MAP.md
 # Who does what and where. Keep in sync with refactors.
-# Last updated: 2026-05-24
+# Last updated: 2026-12-06 (bbae5db)
 
 ---
 
@@ -88,4 +88,7 @@
 | `_headers` | CSP, HSTS, cache-control per path | @html-agent + @security-engineer | Update CSP when adding new external origins |
 | `_redirects` | `/salvatorepesti.com.html → /`, `/index.html → /` | @html-agent | Cloudflare Pages redirect rules |
 | `wrangler.toml` | Pages config — name, build output dir | @html-agent | Auto-detected by Wrangler; renamed cloudflare.toml d06cd53; project name salvatorepesti-com→salvatorepesti 216ab7a |
-| `.gitignore` | Git ignore rules | @html-agent | Added d06cd53 |
+| `.gitignore` | Git ignore rules | @html-agent | Added d06cd53; += `.wrangler/`, `graphify-out/20??-*/` bbae5db |
+| `public/404.html` | Not-found page (noindex) | @html-agent | Links favicon.svg/.ico + apple-touch-icon (bbae5db) |
+| `public/favicon.svg`, `public/favicon.ico`, `public/assets/icons/apple-touch-icon.png` | "SP" mark, Geist Mono 700 as paths, white on #0a0a0a; ico 16/32/48, touch 180px | @html-agent | Linked from index.html + 404.html `<head>` (bbae5db) |
+| `email-signature.html` | Thunderbird HTML email signature | @html-agent | Repo root — NOT deployed (outside public/) (bbae5db) |

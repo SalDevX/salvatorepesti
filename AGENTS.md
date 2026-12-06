@@ -1,6 +1,6 @@
 # salvatorepesti.com — AGENTS.md
 # Specialized agent team for 100 nodes.
-# Last updated: 2026-05-24 (80cb252)
+# Last updated: 2026-12-06 (bbae5db)
 
 ---
 
@@ -9,7 +9,7 @@
 | Task | Read this file |
 |------|----------------|
 | ALL tasks — entry point (read first) | `agents/dispatcher.prompt` |
-| Edit `public/index.html`, `public/css/`, `public/js/`, `public/_headers`, `public/_redirects`, `wrangler.toml`, `.gitignore` | `agents/html-agent.prompt` |
+| Edit `public/index.html`, `public/css/`, `public/js/`, `public/_headers`, `public/_redirects`, `public/404.html`, `public/favicon.*`, `public/assets/icons/`, `wrangler.toml`, `.gitignore`, `email-signature.html` | `agents/html-agent.prompt` |
 | Edit `tools/validator.py`, `tools/validator_rules.py`, `tools/meta_controller.py`, `bin/` | `agents/tooling-agent.prompt` |
 | Doc sync after commit / MEMORY.md / MEMORY_MAP.md | `agents/memory-keeper.prompt` |
 | Security review — auth, I/O, external scripts, credentials | `agents/security-engineer.prompt` |
