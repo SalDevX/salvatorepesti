@@ -42,14 +42,14 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1796530384.0785842,
-    "seen": 1796530384.6357214,
+    "mtime": 1796531312.7395446,
+    "seen": 1796531337.473864,
     "ast_hash": "d3b3103b86e662efb1244745da74c8cf",
     "semantic_hash": ""
   },
   "memory/MEMORY_MAP.md": {
-    "mtime": 1796530384.0801945,
-    "seen": 1796530384.6357355,
+    "mtime": 1796531312.741695,
+    "seen": 1796531337.4738765,
     "ast_hash": "c266efaffdabe1271811ee00ecb4ccfb",
     "semantic_hash": ""
   },
@@ -60,15 +60,15 @@
     "semantic_hash": ""
   },
   "memory/MEMORY.md": {
-    "mtime": 1796530384.0816243,
-    "seen": 1796530384.635731,
-    "ast_hash": "ecae1d6676d3e3e8c2f02e6e35186b5b",
+    "mtime": 1796531327.9540777,
+    "seen": 1796531337.4738722,
+    "ast_hash": "16eea4d9381341b6cae16109505ca7ee",
     "semantic_hash": ""
   },
   "memory/MEMORY_CHANGELOG.md": {
-    "mtime": 1796530384.0816243,
-    "seen": 1796530384.6357336,
-    "ast_hash": "b3ce147d6f9b063474be1d4ea8bb2897",
+    "mtime": 1796531336.9877295,
+    "seen": 1796531337.4738743,
+    "ast_hash": "6d168575715a118e124bdfe6f7b17e2a",
     "semantic_hash": ""
   },
   ".claude/settings.json": {
@@ -127,13 +127,13 @@
   },
   "email-signature.html": {
     "mtime": 1796529810.4773612,
-    "seen": 1796530193.1654685,
+    "seen": 1796530671.1037173,
     "ast_hash": "d10657371bb4a3b5528c83edabfe4e7e",
     "semantic_hash": ""
   },
   "public/404.html": {
     "mtime": 1796529810.478656,
-    "seen": 1796530193.1654816,
+    "seen": 1796530671.1037261,
     "ast_hash": "af3f412fd2097e8a6fc07323807885b5",
     "semantic_hash": ""
   },
@@ -144,8 +144,8 @@
     "semantic_hash": ""
   },
   "public/index.html": {
-    "mtime": 1796530179.3735285,
-    "seen": 1796530193.1654868,
+    "mtime": 1796531312.741695,
+    "seen": 1796531337.4738872,
     "ast_hash": "e69fb3a56266a4a9e03abb7a647db457",
     "semantic_hash": ""
   },
@@ -265,14 +265,20 @@
   },
   "public/assets/icons/apple-touch-icon.png": {
     "mtime": 1796529810.478656,
-    "seen": 1796530193.1654894,
+    "seen": 1796530671.1037314,
     "ast_hash": "5902a7d5ea1e1b8c616b308765a4625e",
     "semantic_hash": ""
   },
   "public/favicon.svg": {
     "mtime": 1796529810.478656,
-    "seen": 1796530193.1655307,
+    "seen": 1796530671.1037607,
     "ast_hash": "ad6408a59a87e740ae7034e73a222b9c",
+    "semantic_hash": ""
+  },
+  ".github/workflows/deploy.yml": {
+    "mtime": 1796531315.0322497,
+    "seen": 1796531337.4738605,
+    "ast_hash": "f8931a121900ea5593f757546d13c94e",
     "semantic_hash": ""
   }
 }
