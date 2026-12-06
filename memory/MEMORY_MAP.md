@@ -83,7 +83,7 @@
 | `logs/` | Failure reports | @meta-controller | `meta-controller-YYYY-MM-DD-HH-MM-SS.md` |
 | `index.html` | All markup, Cloudflare email protection, case studies | @html-agent | Entry point — all god nodes declared here |
 | `css/fonts.css` | Google Fonts @import | @html-agent | Load order: fonts.css → main.css |
-| `css/main.css` | All styles incl. `.ext-arrow`, `.reveal`, layout | @html-agent | No inline styles in HTML |
+| `css/main.css` | All styles incl. `.ext-arrow`, `.reveal`, layout, galleries (`.gal`, `.gal-phone`, `.gal-screen` + `.gal-slide--wide` for 16:10 desktop slides) | @html-agent | No inline styles in HTML |
 | `js/main.js` | `clock()`, deploy date stamp, `reveal()` | @html-agent | Replaces all former inline scripts |
 | `_headers` | CSP, HSTS, cache-control per path | @html-agent + @security-engineer | Update CSP when adding new external origins |
 | `_redirects` | `/salvatorepesti.com.html → /`, `/index.html → /` | @html-agent | Cloudflare Pages redirect rules |
