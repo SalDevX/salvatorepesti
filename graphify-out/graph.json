@@ -1471,7 +1471,7 @@
       "label": "MEMORY_MAP.md",
       "_origin": "ast",
       "community": 4,
-      "community_name": "Last updated: 2026-05-24",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "page",
       "norm_label": "memory_map.md",
@@ -1483,7 +1483,7 @@
       "label": "Agent System \u2014 @memory-keeper",
       "_origin": "ast",
       "community": 4,
-      "community_name": "Last updated: 2026-05-24",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "agent system \u2014 @memory-keeper",
@@ -1495,7 +1495,7 @@
       "label": "Community 0 \u2014 Meta-Controller (tools/meta_controller.py)",
       "_origin": "ast",
       "community": 4,
-      "community_name": "Last updated: 2026-05-24",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "community 0 \u2014 meta-controller (tools/meta_controller.py)",
@@ -1507,7 +1507,7 @@
       "label": "Community 1 \u2014 Portfolio Presentation (index.html + js/main.js)",
       "_origin": "ast",
       "community": 4,
-      "community_name": "Last updated: 2026-05-24",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "community 1 \u2014 portfolio presentation (index.html + js/main.js)",
@@ -1519,7 +1519,7 @@
       "label": "Community 2 \u2014 Validator Core (tools/validator.py)",
       "_origin": "ast",
       "community": 4,
-      "community_name": "Last updated: 2026-05-24",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "community 2 \u2014 validator core (tools/validator.py)",
@@ -1531,7 +1531,7 @@
       "label": "Community 3 \u2014 Validator Rules: Project-Specific (tools/validator_rules.py)",
       "_origin": "ast",
       "community": 4,
-      "community_name": "Last updated: 2026-05-24",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "community 3 \u2014 validator rules: project-specific (tools/validator_rules.py)",
@@ -1543,7 +1543,7 @@
       "label": "Community 4 \u2014 CDN / Performance (index.html)",
       "_origin": "ast",
       "community": 4,
-      "community_name": "Last updated: 2026-05-24",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "community 4 \u2014 cdn / performance (index.html)",
@@ -1555,7 +1555,7 @@
       "label": "Community 5 \u2014 Cloudflare / Edge (index.html + _headers + wrangler.toml)",
       "_origin": "ast",
       "community": 4,
-      "community_name": "Last updated: 2026-05-24",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "community 5 \u2014 cloudflare / edge (index.html + _headers + wrangler.toml)",
@@ -1567,7 +1567,7 @@
       "label": "Community 6 \u2014 Security (index.html + _headers)",
       "_origin": "ast",
       "community": 4,
-      "community_name": "Last updated: 2026-05-24",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "community 6 \u2014 security (index.html + _headers)",
@@ -1579,7 +1579,7 @@
       "label": "Community 7 \u2014 Validator Rules: Diff Parsing (tools/validator.py)",
       "_origin": "ast",
       "community": 4,
-      "community_name": "Last updated: 2026-05-24",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "community 7 \u2014 validator rules: diff parsing (tools/validator.py)",
@@ -1591,7 +1591,7 @@
       "label": "Community 8 \u2014 Validator Rules: Mobile/Desktop Parity / Email (tools/validator.py)",
       "_origin": "ast",
       "community": 4,
-      "community_name": "Last updated: 2026-05-24",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "community 8 \u2014 validator rules: mobile/desktop parity / email (tools/validator.py)",
@@ -1599,14 +1599,14 @@
       "source_location": "L57"
     },
     {
-      "id": "memory_memory_map_last_updated_2026_05_24",
-      "label": "Last updated: 2026-05-24",
+      "id": "memory_memory_map_last_updated_2026_12_06_bbae5db",
+      "label": "Last updated: 2026-12-06 (bbae5db)",
       "_origin": "ast",
       "community": 4,
-      "community_name": "Last updated: 2026-05-24",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "last updated: 2026-05-24",
+      "norm_label": "last updated: 2026-12-06 (bbae5db)",
       "source_file": "memory/MEMORY_MAP.md",
       "source_location": "L3"
     },
@@ -1615,7 +1615,7 @@
       "label": "salvatorepesti.com \u2014 MEMORY_MAP.md",
       "_origin": "ast",
       "community": 4,
-      "community_name": "Last updated: 2026-05-24",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "salvatorepesti.com \u2014 memory_map.md",
@@ -1627,7 +1627,7 @@
       "label": "Who does what and where. Keep in sync with refactors.",
       "_origin": "ast",
       "community": 4,
-      "community_name": "Last updated: 2026-05-24",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "who does what and where. keep in sync with refactors.",
@@ -1639,7 +1639,7 @@
       "label": "AGENTS.md",
       "_origin": "ast",
       "community": 5,
-      "community_name": "Last updated: 2026-12-06 (d4ce019)",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "page",
       "norm_label": "agents.md",
@@ -1651,7 +1651,7 @@
       "label": "Critical Path",
       "_origin": "ast",
       "community": 5,
-      "community_name": "Last updated: 2026-12-06 (d4ce019)",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "critical path",
@@ -1663,7 +1663,7 @@
       "label": "Global invariants \u2014 apply to every task, every agent",
       "_origin": "ast",
       "community": 5,
-      "community_name": "Last updated: 2026-12-06 (d4ce019)",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "global invariants \u2014 apply to every task, every agent",
@@ -1675,7 +1675,7 @@
       "label": "God Nodes \u2014 never touch without full cross-agent audit",
       "_origin": "ast",
       "community": 5,
-      "community_name": "Last updated: 2026-12-06 (d4ce019)",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "god nodes \u2014 never touch without full cross-agent audit",
@@ -1683,14 +1683,14 @@
       "source_location": "L65"
     },
     {
-      "id": "agents_last_updated_2026_12_06_d4ce019",
-      "label": "Last updated: 2026-12-06 (d4ce019)",
+      "id": "agents_last_updated_2026_12_06_bbae5db",
+      "label": "Last updated: 2026-12-06 (bbae5db)",
       "_origin": "ast",
       "community": 5,
-      "community_name": "Last updated: 2026-12-06 (d4ce019)",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "last updated: 2026-12-06 (d4ce019)",
+      "norm_label": "last updated: 2026-12-06 (bbae5db)",
       "source_file": "AGENTS.md",
       "source_location": "L3"
     },
@@ -1699,7 +1699,7 @@
       "label": "Memory load policy",
       "_origin": "ast",
       "community": 5,
-      "community_name": "Last updated: 2026-12-06 (d4ce019)",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "memory load policy",
@@ -1711,7 +1711,7 @@
       "label": "Routing \u2014 which file to read",
       "_origin": "ast",
       "community": 5,
-      "community_name": "Last updated: 2026-12-06 (d4ce019)",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "routing \u2014 which file to read",
@@ -1723,7 +1723,7 @@
       "label": "salvatorepesti.com \u2014 AGENTS.md",
       "_origin": "ast",
       "community": 5,
-      "community_name": "Last updated: 2026-12-06 (d4ce019)",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "salvatorepesti.com \u2014 agents.md",
@@ -1735,7 +1735,7 @@
       "label": "Specialized agent team for 100 nodes.",
       "_origin": "ast",
       "community": 5,
-      "community_name": "Last updated: 2026-12-06 (d4ce019)",
+      "community_name": "Last updated: 2026-12-06 (bbae5db)",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "specialized agent team for 100 nodes.",
@@ -3040,7 +3040,7 @@
     },
     {
       "source": "agents",
-      "target": "agents_last_updated_2026_12_06_d4ce019",
+      "target": "agents_last_updated_2026_12_06_bbae5db",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -3061,7 +3061,7 @@
       "weight": 1.0
     },
     {
-      "source": "agents_last_updated_2026_12_06_d4ce019",
+      "source": "agents_last_updated_2026_12_06_bbae5db",
       "target": "agents_memory_load_policy",
       "relation": "contains",
       "_origin": "ast",
@@ -3072,7 +3072,7 @@
       "weight": 1.0
     },
     {
-      "source": "agents_last_updated_2026_12_06_d4ce019",
+      "source": "agents_last_updated_2026_12_06_bbae5db",
       "target": "agents_global_invariants_apply_to_every_task_every_agent",
       "relation": "contains",
       "_origin": "ast",
@@ -3083,7 +3083,7 @@
       "weight": 1.0
     },
     {
-      "source": "agents_last_updated_2026_12_06_d4ce019",
+      "source": "agents_last_updated_2026_12_06_bbae5db",
       "target": "agents_god_nodes_never_touch_without_full_cross_agent_audit",
       "relation": "contains",
       "_origin": "ast",
@@ -3094,7 +3094,7 @@
       "weight": 1.0
     },
     {
-      "source": "agents_last_updated_2026_12_06_d4ce019",
+      "source": "agents_last_updated_2026_12_06_bbae5db",
       "target": "agents_routing_which_file_to_read",
       "relation": "contains",
       "_origin": "ast",
@@ -3469,7 +3469,7 @@
     },
     {
       "source": "memory_memory_map",
-      "target": "memory_memory_map_last_updated_2026_05_24",
+      "target": "memory_memory_map_last_updated_2026_12_06_bbae5db",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -3479,7 +3479,7 @@
       "weight": 1.0
     },
     {
-      "source": "memory_memory_map_last_updated_2026_05_24",
+      "source": "memory_memory_map_last_updated_2026_12_06_bbae5db",
       "target": "memory_memory_map_community_1_portfolio_presentation_index_html_js_main_js",
       "relation": "contains",
       "_origin": "ast",
@@ -3490,7 +3490,7 @@
       "weight": 1.0
     },
     {
-      "source": "memory_memory_map_last_updated_2026_05_24",
+      "source": "memory_memory_map_last_updated_2026_12_06_bbae5db",
       "target": "memory_memory_map_community_2_validator_core_tools_validator_py",
       "relation": "contains",
       "_origin": "ast",
@@ -3501,7 +3501,7 @@
       "weight": 1.0
     },
     {
-      "source": "memory_memory_map_last_updated_2026_05_24",
+      "source": "memory_memory_map_last_updated_2026_12_06_bbae5db",
       "target": "memory_memory_map_community_3_validator_rules_project_specific_tools_validator_rules_py",
       "relation": "contains",
       "_origin": "ast",
@@ -3512,7 +3512,7 @@
       "weight": 1.0
     },
     {
-      "source": "memory_memory_map_last_updated_2026_05_24",
+      "source": "memory_memory_map_last_updated_2026_12_06_bbae5db",
       "target": "memory_memory_map_community_4_cdn_performance_index_html",
       "relation": "contains",
       "_origin": "ast",
@@ -3523,7 +3523,7 @@
       "weight": 1.0
     },
     {
-      "source": "memory_memory_map_last_updated_2026_05_24",
+      "source": "memory_memory_map_last_updated_2026_12_06_bbae5db",
       "target": "memory_memory_map_community_5_cloudflare_edge_index_html_headers_wrangler_toml",
       "relation": "contains",
       "_origin": "ast",
@@ -3534,7 +3534,7 @@
       "weight": 1.0
     },
     {
-      "source": "memory_memory_map_last_updated_2026_05_24",
+      "source": "memory_memory_map_last_updated_2026_12_06_bbae5db",
       "target": "memory_memory_map_community_6_security_index_html_headers",
       "relation": "contains",
       "_origin": "ast",
@@ -3545,7 +3545,7 @@
       "weight": 1.0
     },
     {
-      "source": "memory_memory_map_last_updated_2026_05_24",
+      "source": "memory_memory_map_last_updated_2026_12_06_bbae5db",
       "target": "memory_memory_map_community_7_validator_rules_diff_parsing_tools_validator_py",
       "relation": "contains",
       "_origin": "ast",
@@ -3556,7 +3556,7 @@
       "weight": 1.0
     },
     {
-      "source": "memory_memory_map_last_updated_2026_05_24",
+      "source": "memory_memory_map_last_updated_2026_12_06_bbae5db",
       "target": "memory_memory_map_community_8_validator_rules_mobile_desktop_parity_email_tools_validator_py",
       "relation": "contains",
       "_origin": "ast",
@@ -3567,7 +3567,7 @@
       "weight": 1.0
     },
     {
-      "source": "memory_memory_map_last_updated_2026_05_24",
+      "source": "memory_memory_map_last_updated_2026_12_06_bbae5db",
       "target": "memory_memory_map_agent_system_memory_keeper",
       "relation": "contains",
       "_origin": "ast",
@@ -3578,7 +3578,7 @@
       "weight": 1.0
     },
     {
-      "source": "memory_memory_map_last_updated_2026_05_24",
+      "source": "memory_memory_map_last_updated_2026_12_06_bbae5db",
       "target": "memory_memory_map_community_0_meta_controller_tools_meta_controller_py",
       "relation": "contains",
       "_origin": "ast",
@@ -4896,5 +4896,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "d4ce019b41211368d89b122e08c67d766de3e72d"
+  "built_at_commit": "bbae5db9b0d1ca3e784258c5e3aebaa9aed9987f"
 }

@@ -1,6 +1,6 @@
 # salvatorepesti.com — AGENTS.md
 # Specialized agent team for 100 nodes.
-# Last updated: 2026-12-06 (d4ce019)
+# Last updated: 2026-12-06 (bbae5db)
 
 ---
 

@@ -1,7 +1,7 @@
 # Graph Report - salvatorepesti.com  (2026-12-06)
 
 ## Corpus Check
-- 23 files · ~37,767 words
+- 21 files · ~37,903 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `d4ce019b`
+- Built from commit: `bbae5db9`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -19,8 +19,8 @@
 - smoke_test.py
 - FailBlock
 - commit
-- Last updated: 2026-05-24
-- Last updated: 2026-12-06 (d4ce019)
+- Last updated: 2026-12-06 (bbae5db)
+- Last updated: 2026-12-06 (bbae5db)
 - salvatorepesti.com — Claude Memory
 - Load on demand — when verifying a spec.
 - Session Start
@@ -29,7 +29,7 @@
 - asset_versions.py
 
 ## God Nodes (most connected - your core abstractions)
-1. `Last updated: 2026-05-24` - 11 edges
+1. `Last updated: 2026-12-06 (bbae5db)` - 11 edges
 2. `_run_validator()` - 10 edges
 3. `_make_diff()` - 9 edges
 4. `FailBlock` - 9 edges
@@ -73,13 +73,13 @@ Nodes (15): log_info(), log_warn(), main(), run_agent(), run_validator(), test_f
 Cohesion: 0.29
 Nodes (17): check_dirty(), commit(), git(), graphify_update(), main(), parse_args(), print_section(), push_and_deploy() (+9 more)
 
-### Community 4 - "Last updated: 2026-05-24"
+### Community 4 - "Last updated: 2026-12-06 (bbae5db)"
 Cohesion: 0.14
 Nodes (13): Agent System — @memory-keeper, Community 0 — Meta-Controller (tools/meta_controller.py), Community 1 — Portfolio Presentation (index.html + js/main.js), Community 2 — Validator Core (tools/validator.py), Community 3 — Validator Rules: Project-Specific (tools/validator_rules.py), Community 4 — CDN / Performance (index.html), Community 5 — Cloudflare / Edge (index.html + _headers + wrangler.toml), Community 6 — Security (index.html + _headers) (+5 more)
 
-### Community 5 - "Last updated: 2026-12-06 (d4ce019)"
+### Community 5 - "Last updated: 2026-12-06 (bbae5db)"
 Cohesion: 0.22
-Nodes (8): Critical Path, Global invariants — apply to every task, every agent, God Nodes — never touch without full cross-agent audit, Last updated: 2026-12-06 (d4ce019), Memory load policy, Routing — which file to read, salvatorepesti.com — AGENTS.md, Specialized agent team for 100 nodes.
+Nodes (8): Critical Path, Global invariants — apply to every task, every agent, God Nodes — never touch without full cross-agent audit, Last updated: 2026-12-06 (bbae5db), Memory load policy, Routing — which file to read, salvatorepesti.com — AGENTS.md, Specialized agent team for 100 nodes.
 
 ### Community 6 - "salvatorepesti.com — Claude Memory"
 Cohesion: 0.22
@@ -119,5 +119,5 @@ _Questions this graph is uniquely positioned to answer:_
   _Cohesion score 0.10114942528735632 - nodes in this community are weakly interconnected._
 - **Should `smoke_test.py` be split into smaller, more focused modules?**
   _Cohesion score 0.07957957957957958 - nodes in this community are weakly interconnected._
-- **Should `Last updated: 2026-05-24` be split into smaller, more focused modules?**
+- **Should `Last updated: 2026-12-06 (bbae5db)` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
