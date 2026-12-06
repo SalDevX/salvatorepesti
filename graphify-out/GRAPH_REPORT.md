@@ -1,111 +1,123 @@
-# Graph Report - salvatorepesti.com  (2026-05-24)
+# Graph Report - salvatorepesti.com  (2026-12-06)
 
 ## Corpus Check
-- 7 files · ~8,707 words
+- 23 files · ~37,767 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 108 nodes · 155 edges · 9 communities detected
-- Extraction: 90% EXTRACTED · 10% INFERRED · 0% AMBIGUOUS · INFERRED: 16 edges (avg confidence: 0.83)
+- 176 nodes · 246 edges · 18 communities (17 shown, 1 thin omitted)
+- Extraction: 90% EXTRACTED · 10% INFERRED · 0% AMBIGUOUS · INFERRED: 24 edges (avg confidence: 0.87)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f4bff3c9`
+- Built from commit: `d4ce019b`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- [[_COMMUNITY_Community 0|Community 0]]
-- [[_COMMUNITY_Community 1|Community 1]]
-- [[_COMMUNITY_Community 2|Community 2]]
-- [[_COMMUNITY_Community 3|Community 3]]
-- [[_COMMUNITY_Community 4|Community 4]]
-- [[_COMMUNITY_Community 5|Community 5]]
-- [[_COMMUNITY_Community 6|Community 6]]
-- [[_COMMUNITY_Community 7|Community 7]]
-- [[_COMMUNITY_Community 8|Community 8]]
+- validator.py
+- smoke_test.py
+- FailBlock
+- commit
+- Last updated: 2026-05-24
+- Last updated: 2026-12-06 (d4ce019)
+- salvatorepesti.com — Claude Memory
+- Load on demand — when verifying a spec.
+- Session Start
+- MEMORY_CHANGELOG.md
+- main.js
+- asset_versions.py
 
 ## God Nodes (most connected - your core abstractions)
-1. `salvatorepesti.com — Personal Portfolio Site` - 29 edges
+1. `Last updated: 2026-05-24` - 11 edges
 2. `_run_validator()` - 10 edges
 3. `_make_diff()` - 9 edges
-4. `MetaController` - 6 edges
-5. `_rule_sftp_deploy_logic_gate()` - 5 edges
-6. `_rule_email_protection_intact()` - 5 edges
-7. `Cloudflare Ecosystem` - 5 edges
-8. `files_in_diff()` - 4 edges
-9. `files_touched_in_diff()` - 4 edges
-10. `added_lines_for_file()` - 4 edges
+4. `FailBlock` - 9 edges
+5. `MetaController` - 9 edges
+6. `_load_project_rules()` - 9 edges
+7. `Load on demand — when verifying a spec.` - 6 edges
+8. `RetryPlan` - 5 edges
+9. `files_in_diff()` - 5 edges
+10. `files_touched_in_diff()` - 5 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `test_metacontroller_escalates_to_human_on_rule2()` --calls--> `FailBlock`  [INFERRED]
+- `test_meta_controller_import()` --uses--> `FailBlock`  [INFERRED]
   tests/smoke_test.py → tools/meta_controller.py
-- `test_metacontroller_escalates_to_human_on_rule2()` --calls--> `MetaController`  [INFERRED]
+- `test_meta_controller_import()` --uses--> `MetaController`  [INFERRED]
   tests/smoke_test.py → tools/meta_controller.py
-- `_rule_email_protection_intact()` --calls--> `removed_lines()`  [INFERRED]
-  tools/validator_rules.py → tools/validator.py
-- `_rule_email_protection_intact()` --calls--> `files_touched_in_diff()`  [INFERRED]
-  tools/validator_rules.py → tools/validator.py
-- `_rule_no_inline_styles()` --calls--> `added_lines_for_file()`  [INFERRED]
-  tools/validator_rules.py → tools/validator.py
+- `test_meta_controller_import()` --uses--> `RetryPlan`  [INFERRED]
+  tests/smoke_test.py → tools/meta_controller.py
+- `test_failblock_from_text_parses_category()` --uses--> `FailBlock`  [INFERRED]
+  tests/smoke_test.py → tools/meta_controller.py
+- `test_failblock_infers_category_from_signal()` --uses--> `FailBlock`  [INFERRED]
+  tests/smoke_test.py → tools/meta_controller.py
 
-## Hyperedges (group relationships)
-- **Edge, Security, and Authentication as Core Practice Triad** — salvatorepesti_com_edge_infrastructure, salvatorepesti_com_secure_web_architecture, salvatorepesti_com_authentication_systems [INFERRED 0.85]
-- **Case 01 Cloudflare Auth Stack (Workers, D1, WebAuthn, TypeScript)** — salvatorepesti_com_case01_cloudflare_auth, salvatorepesti_com_cloudflare_ecosystem, salvatorepesti_com_authentication_systems [EXTRACTED 1.00]
-- **Engineering Philosophy: Boundaries, Security Posture, Documentation** — salvatorepesti_com_approach_boundaries, salvatorepesti_com_approach_security_posture, salvatorepesti_com_approach_documentation, salvatorepesti_com_approach_read_system [EXTRACTED 0.95]
+## Import Cycles
+- None detected.
 
-## Communities (10 total, 0 thin omitted)
+## Communities (18 total, 1 thin omitted)
 
-### Community 0 - "Community 0"
-Cohesion: 0.1
-Nodes (26): added_lines(), files_in_diff(), files_touched_in_diff(), _load_project_rules(), main(), Desktop UI changes must be paired with a matching mobile change in the same diff, Asset filenames referenced in diffs must exist on disk in assets/., Desktop UI changes must be paired with a matching mobile change in the same diff (+18 more)
+### Community 0 - "validator.py"
+Cohesion: 0.10
+Nodes (28): added_lines(), added_lines_for_file(), files_in_diff(), files_touched_in_diff(), _load_project_rules(), main(), Asset filenames referenced in diffs must exist on disk in assets/., Desktop UI changes must be paired with a matching mobile change in the same… (+20 more)
 
-### Community 1 - "Community 1"
-Cohesion: 0.12
+### Community 1 - "smoke_test.py"
+Cohesion: 0.08
 Nodes (11): _make_diff(), _run_validator(), test_rule1_fails_on_inline_style(), test_rule1_only_fires_on_index_html(), test_rule1_passes_on_class_attribute(), test_rule2_fails_when_email_decode_removed(), test_rule2_passes_when_email_decode_untouched(), test_rule3_fails_on_unsafe_eval() (+3 more)
 
-### Community 2 - "Community 2"
-Cohesion: 0.23
-Nodes (7): test_metacontroller_escalates_to_human_on_rule2(), FailBlock, from_text(), _infer_category(), MetaController, holography — tools/meta_controller.py Generic retry loop logic. Copy to your pro, RetryPlan
+### Community 2 - "FailBlock"
+Cohesion: 0.16
+Nodes (15): log_info(), log_warn(), main(), run_agent(), run_validator(), test_failblock_from_text_parses_category(), test_failblock_infers_category_from_signal(), test_meta_controller_import() (+7 more)
 
-### Community 3 - "Community 3"
-Cohesion: 0.18
-Nodes (12): Principle: Boundaries Over Abstractions, Principle: Leave It Better Documented, Principle: Read the System Before You Touch It, Principle: Ship in the Open, Live Clock Script (WITA UTC+8), Cloudflare Email Protection (email-decode.min.js), Deploy Date Stamp Script, Geist & Geist Mono Typefaces (Google Fonts) (+4 more)
+### Community 3 - "commit"
+Cohesion: 0.29
+Nodes (17): check_dirty(), commit(), git(), graphify_update(), main(), parse_args(), print_section(), push_and_deploy() (+9 more)
 
-### Community 4 - "Community 4"
-Cohesion: 0.25
-Nodes (8): added_lines_for_file(), Added lines scoped to a specific file's hunks only., tools/validator_rules.py — salvatorepesti.com Project-specific validator rules., index.html must not gain inline style= attributes — use CSS classes instead., _headers CSP must not gain unsafe-eval or wildcard script-src., _headers CSP must not gain unsafe-eval or wildcard script-src., _rule_csp_not_weakened(), _rule_no_inline_styles()
+### Community 4 - "Last updated: 2026-05-24"
+Cohesion: 0.14
+Nodes (13): Agent System — @memory-keeper, Community 0 — Meta-Controller (tools/meta_controller.py), Community 1 — Portfolio Presentation (index.html + js/main.js), Community 2 — Validator Core (tools/validator.py), Community 3 — Validator Rules: Project-Specific (tools/validator_rules.py), Community 4 — CDN / Performance (index.html), Community 5 — Cloudflare / Edge (index.html + _headers + wrangler.toml), Community 6 — Security (index.html + _headers) (+5 more)
 
-### Community 5 - "Community 5"
-Cohesion: 0.4
-Nodes (5): Automated Release Pipelines, Case 02 — SaaS p95 TTFB Reduction 71%, CDN & Caching Strategies, Frontend Performance Optimization, Infrastructure & Deployment Automation
+### Community 5 - "Last updated: 2026-12-06 (d4ce019)"
+Cohesion: 0.22
+Nodes (8): Critical Path, Global invariants — apply to every task, every agent, God Nodes — never touch without full cross-agent audit, Last updated: 2026-12-06 (d4ce019), Memory load policy, Routing — which file to read, salvatorepesti.com — AGENTS.md, Specialized agent team for 100 nodes.
 
-### Community 6 - "Community 6"
-Cohesion: 0.4
-Nodes (5): API Design & Edge Compute, Authentication Systems, Case 01 — Cloudflare-native Auth Layer for Fintech, Cloudflare Ecosystem, Edge Infrastructure
+### Community 6 - "salvatorepesti.com — Claude Memory"
+Cohesion: 0.22
+Nodes (8): Architecture, Cascade / Fallback Systems, Data Flow, Deploy / Build Pipeline, Key Components, Known Issues / Fragile, Recent Fixes, salvatorepesti.com — Claude Memory
 
-### Community 7 - "Community 7"
-Cohesion: 0.4
-Nodes (5): Principle: Security Is a Posture, Not a Sprint, Browser Security Hardening, Salvatore Pesti, Secure Web Architecture, Security Auditing & Hardening
+### Community 7 - "Load on demand — when verifying a spec."
+Cohesion: 0.22
+Nodes (8): Cloudflare Pages _headers Format, CSP Script Allowlist (as of 2026-05-24), Deploy Mode, God Node Audit Protocol, Load on demand — when verifying a spec., Memory Module Load Policy, salvatorepesti.com — MEMORY_REFERENCE.md, Schemas, deploy modes, lookup tables.
 
-### Community 8 - "Community 8"
-Cohesion: 0.67
-Nodes (3): Principle: Tooling Earns Its Keep, Case 03 — Custom Workflow Tooling (Media Client), Custom Tooling & Workflow Engineering
+### Community 8 - "Session Start"
+Cohesion: 0.33
+Nodes (5): After Every Code Change, Before Applying Any Diff, Before Every Task, graphify, Session Start
+
+### Community 9 - "MEMORY_CHANGELOG.md"
+Cohesion: 0.40
+Nodes (4): 2026-05-24, Append-only fix history. Never edit existing entries., Load on demand — recent fix context only., salvatorepesti.com — MEMORY_CHANGELOG.md
+
+### Community 11 - "asset_versions.py"
+Cohesion: 0.50
+Nodes (4): file_hash(), main(), Path, stamp()
 
 ## Knowledge Gaps
-- **29 isolated node(s):** `Files present in a diff via --- a/ headers. Does not catch new files (use files_`, `Files touched in a diff via +++ b/ headers. Includes new files where source side`, `Added lines scoped to a specific file's hunks only.`, `Removed lines scoped to a specific file's hunks only.`, `js/data.js is generated — must not be edited directly.` (+24 more)
+- **38 isolated node(s):** `salvatorepesti.com — AGENTS.md`, `Specialized agent team for 100 nodes.`, `Routing — which file to read`, `Memory load policy`, `Global invariants — apply to every task, every agent` (+33 more)
   These have ≤1 connection - possible missing edges or undocumented components.
+- **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `salvatorepesti.com — Personal Portfolio Site` connect `Community 3` to `Community 8`, `Community 5`, `Community 6`, `Community 7`?**
-  _High betweenness centrality (0.066) - this node is a cross-community bridge._
-- **Why does `test_metacontroller_escalates_to_human_on_rule2()` connect `Community 2` to `Community 1`?**
-  _High betweenness centrality (0.058) - this node is a cross-community bridge._
-- **What connects `Files present in a diff via --- a/ headers. Does not catch new files (use files_`, `Files touched in a diff via +++ b/ headers. Includes new files where source side`, `Added lines scoped to a specific file's hunks only.` to the rest of the system?**
-  _29 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `Community 0` be split into smaller, more focused modules?**
-  _Cohesion score 0.1 - nodes in this community are weakly interconnected._
-- **Should `Community 1` be split into smaller, more focused modules?**
-  _Cohesion score 0.12 - nodes in this community are weakly interconnected._
+- **Why does `MetaController` connect `FailBlock` to `smoke_test.py`?**
+  _High betweenness centrality (0.029) - this node is a cross-community bridge._
+- **Why does `FailBlock` connect `FailBlock` to `smoke_test.py`?**
+  _High betweenness centrality (0.008) - this node is a cross-community bridge._
+- **What connects `salvatorepesti.com — AGENTS.md`, `Specialized agent team for 100 nodes.`, `Routing — which file to read` to the rest of the system?**
+  _38 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `validator.py` be split into smaller, more focused modules?**
+  _Cohesion score 0.10114942528735632 - nodes in this community are weakly interconnected._
+- **Should `smoke_test.py` be split into smaller, more focused modules?**
+  _Cohesion score 0.07957957957957958 - nodes in this community are weakly interconnected._
+- **Should `Last updated: 2026-05-24` be split into smaller, more focused modules?**
+  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._

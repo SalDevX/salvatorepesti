@@ -59,6 +59,7 @@ git push origin main
 
 | Date | What | File |
 |------|------|------|
+| 2026-12-06 | fix: favicon — /favicon.ico was 404. "SP" mark (Geist Mono 700 as paths, white on #0a0a0a): public/favicon.svg, favicon.ico (16/32/48), assets/icons/apple-touch-icon.png (180); linked from index.html + 404.html | public/favicon.*, public/index.html, public/404.html |
 | 2026-12-05 | fix: stale CSS/JS after deploy (new HTML + day-old main.css/main.js → unstyled cover, dead tour buttons). CSS/JS URLs now ?v=<sha8> via tools/asset_versions.py (bin/commit runs it; --check in smoke tests), css/js cached 1y immutable; cover-v2 + gallery without device frames; 38 tests | tools/asset_versions.py, public/_headers |
 | 2026-12-05 | feat: SAMBAL app tour — case-frame cover + `<dialog class="gal">` gallery (10 slides: 6 stills, 5 mp4 recordings from the real app with a fictional demo kitchen), lazy media, keyboard/swipe/thumbs, reduced-motion safe; assets in public/assets/work/sambal/2026-12/ (1.5 MB); CSP media-src self; +3 tests (35) | public/index.html, public/js/main.js, public/css/main.css |
 | 2026-12-05 | fix(security): Geist fonts self-hosted (public/fonts, OFL) — no Google requests, CSP font/style-src self only; X-Frame-Options DENY, +COOP/CORP same-origin; /fonts/* 1y immutable; public/404.html (noindex); +4 smoke tests (32 pass) | public/_headers, public/css/fonts.css, public/404.html |
@@ -66,5 +67,4 @@ git push origin main
 | 2026-12-05 | content: SAMBAL moved to Case 01 (latest, finished); Wave Lab marked released — 2025–2026, 1 year solo, DSP & plugin engineering (owner confirmed) | index.html |
 | 2026-12-05 | content: portfolio refresh — Available now; stack line adds Python; Case 01 chip TypeScript→JavaScript + FileMaker Bridge; new cases SAMBAL, devOS, OTR Wave Lab, llm-context-router (7 total, renumbered); all `href="#"` replaced with real links | index.html |
 | 2026-12-05 | content: Case 03 reel-engine metrics corrected per owner — "500 hrs shipped · daily / Ongoing" → 1-month live trial, ~12 one-minute videos/night, fully automated | index.html |
-| 2026-05-24 | feat: tools/validator.py — removed_lines_for_file(diff, filename) added; file-scoped removed lines extractor; injected into validator_rules.py module | tools/validator.py |
 

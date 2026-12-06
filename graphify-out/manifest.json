@@ -1,58 +1,290 @@
 {
-  "/home/craftworkson/dev/salvatorepesti.com/js/main.js": {
-    "mtime": 1779611439.6555572,
-    "hash": "efa50a5f94fd66bde53fcb09a00054ee"
-  },
-  "/home/craftworkson/dev/salvatorepesti.com/tools/validator.py": {
+  "tools/validator.py": {
     "mtime": 1779627975.6466033,
-    "hash": "4f98769a0c61ba248ba9f4f6b1c2363c"
+    "seen": 1796529370.983652,
+    "ast_hash": "4f98769a0c61ba248ba9f4f6b1c2363c",
+    "semantic_hash": ""
   },
-  "/home/craftworkson/dev/salvatorepesti.com/tools/validator_rules.py": {
-    "mtime": 1779627991.8410938,
-    "hash": "a1605e0e1aafd136a193643fb87133e8"
+  "tools/validator_rules.py": {
+    "mtime": 1796467473.732408,
+    "seen": 1796529370.9836543,
+    "ast_hash": "f0de6dea8ce5c561ba9ec1fa2fbd5ceb",
+    "semantic_hash": ""
   },
-  "/home/craftworkson/dev/salvatorepesti.com/tools/meta_controller.py": {
+  "tools/meta_controller.py": {
     "mtime": 1779610084.4699872,
-    "hash": "5e2f1924e6e37664a873a4a4cec83000"
+    "seen": 1796529370.98365,
+    "ast_hash": "5e2f1924e6e37664a873a4a4cec83000",
+    "semantic_hash": ""
   },
-  "/home/craftworkson/dev/salvatorepesti.com/tests/smoke_test.py": {
-    "mtime": 1779620003.8878152,
-    "hash": "f27b6b908d4735e21cd5113004c68148"
+  "tests/smoke_test.py": {
+    "mtime": 1796471809.8515143,
+    "seen": 1796529370.9836457,
+    "ast_hash": "333f10f236ec5d70719f9b20befe3144",
+    "semantic_hash": ""
   },
-  "/home/craftworkson/dev/salvatorepesti.com/bin/meta-controller": {
+  "bin/meta-controller": {
     "mtime": 1779610084.4519525,
-    "hash": "63cd21460aaa26a31336d2e363cdf199"
+    "seen": 1796529370.9836411,
+    "ast_hash": "63cd21460aaa26a31336d2e363cdf199",
+    "semantic_hash": ""
   },
-  "/home/craftworkson/dev/salvatorepesti.com/bin/commit": {
-    "mtime": 1779623678.5985546,
-    "hash": "162936ed831ee88227628587410ff66d"
+  "bin/commit": {
+    "mtime": 1796471809.8464804,
+    "seen": 1796529370.983638,
+    "ast_hash": "ae1cde7e728030513af34754ff1b0132",
+    "semantic_hash": ""
   },
-  "/home/craftworkson/dev/salvatorepesti.com/CLAUDE.md": {
+  "CLAUDE.md": {
     "mtime": 1779610084.4649324,
-    "hash": "6b707be07d1e5d1204f755f5fca95b4d"
+    "seen": 1796529370.983669,
+    "ast_hash": "6b707be07d1e5d1204f755f5fca95b4d",
+    "semantic_hash": ""
   },
-  "/home/craftworkson/dev/salvatorepesti.com/AGENTS.md": {
-    "mtime": 1779628228.47178,
-    "hash": "524cf80ff44793cef2cf9d1f30c44d31"
+  "AGENTS.md": {
+    "mtime": 1796529643.8096766,
+    "seen": 1796529644.3590806,
+    "ast_hash": "5102f142097ac1eff275372e256474c7",
+    "semantic_hash": ""
   },
-  "/home/craftworkson/dev/salvatorepesti.com/index.html": {
-    "mtime": 1779633598.777175,
-    "hash": "1624443d6e50804ed5c5c754c27becc8"
-  },
-  "/home/craftworkson/dev/salvatorepesti.com/memory/MEMORY_MAP.md": {
+  "memory/MEMORY_MAP.md": {
     "mtime": 1779633411.7457092,
-    "hash": "c0586fa9d24439bb828060dda13fd625"
+    "seen": 1796529370.9836767,
+    "ast_hash": "c0586fa9d24439bb828060dda13fd625",
+    "semantic_hash": ""
   },
-  "/home/craftworkson/dev/salvatorepesti.com/memory/MEMORY_REFERENCE.md": {
+  "memory/MEMORY_REFERENCE.md": {
     "mtime": 1779612283.8668687,
-    "hash": "0db6b5c3423713ec6a91a118ab2d40c7"
+    "seen": 1796529370.9836788,
+    "ast_hash": "0db6b5c3423713ec6a91a118ab2d40c7",
+    "semantic_hash": ""
   },
-  "/home/craftworkson/dev/salvatorepesti.com/memory/MEMORY.md": {
-    "mtime": 1779633736.3084607,
-    "hash": "adb070a6007d8484c47d484fcdb3e62c"
+  "memory/MEMORY.md": {
+    "mtime": 1796529643.809034,
+    "seen": 1796529644.3590896,
+    "ast_hash": "9f08cd7d56613dd37c7ce26156fd3e11",
+    "semantic_hash": ""
   },
-  "/home/craftworkson/dev/salvatorepesti.com/memory/MEMORY_CHANGELOG.md": {
-    "mtime": 1779633731.3949604,
-    "hash": "81388ee01d83fc0efa4e1ea7af452448"
+  "memory/MEMORY_CHANGELOG.md": {
+    "mtime": 1796529643.809034,
+    "seen": 1796529644.359092,
+    "ast_hash": "2e362da567369ab04142e5f6b09fbf2f",
+    "semantic_hash": ""
+  },
+  ".claude/settings.json": {
+    "mtime": 1779610084.474362,
+    "seen": 1796529370.9836233,
+    "ast_hash": "0e887aba7752c2af84015261ba4b3f17",
+    "semantic_hash": ""
+  },
+  ".wrangler/cache/pages.json": {
+    "mtime": 1796471821.9161901,
+    "seen": 1796529370.983631,
+    "ast_hash": "504cdd53283f98f26082b06b9cf6577b",
+    "semantic_hash": ""
+  },
+  ".wrangler/cache/wrangler-account.json": {
+    "mtime": 1796467229.734142,
+    "seen": 1796529370.9836345,
+    "ast_hash": "3ce886642f2a38dfd0edbc0b58bbbf6e",
+    "semantic_hash": ""
+  },
+  "public/js/main.js": {
+    "mtime": 1796471163.6252828,
+    "seen": 1796529370.9836433,
+    "ast_hash": "be7831f89cfe2f4c4c7929219c173f03",
+    "semantic_hash": ""
+  },
+  "tools/asset_versions.py": {
+    "mtime": 1796471809.8515143,
+    "seen": 1796529370.9836476,
+    "ast_hash": "f125962311c6691fbe1245e51472db9c",
+    "semantic_hash": ""
+  },
+  ".claude/commands/commit.md": {
+    "mtime": 1779610084.474362,
+    "seen": 1796529370.983656,
+    "ast_hash": "7f91c76ba5ce472b854359df164715fe",
+    "semantic_hash": ""
+  },
+  ".claude/commands/domain-agent-builder.md": {
+    "mtime": 1779610084.474362,
+    "seen": 1796529370.9836578,
+    "ast_hash": "bf9a3e65101df1ffe131c7c9c6b66fb4",
+    "semantic_hash": ""
+  },
+  ".claude/commands/framework-auditor.md": {
+    "mtime": 1779610084.474362,
+    "seen": 1796529370.9836593,
+    "ast_hash": "4234fc2df45caa659f84328ffafad65f",
+    "semantic_hash": ""
+  },
+  ".claude/commands/god-node-hunter.md": {
+    "mtime": 1779610084.474362,
+    "seen": 1796529370.9836607,
+    "ast_hash": "e307af1056511026c32587d1817c47a8",
+    "semantic_hash": ""
+  },
+  ".claude/commands/memory-bootstrapper.md": {
+    "mtime": 1779610084.474362,
+    "seen": 1796529370.9836624,
+    "ast_hash": "fbb9e86619bae7eac77d750dc6c93d04",
+    "semantic_hash": ""
+  },
+  ".claude/commands/memory-keeper.md": {
+    "mtime": 1779610084.474362,
+    "seen": 1796529370.9836643,
+    "ast_hash": "62b1b7f155e856a86d1d5dd84c8b20a2",
+    "semantic_hash": ""
+  },
+  "email-signature.html": {
+    "mtime": 1780638945.9739919,
+    "seen": 1796529370.9836705,
+    "ast_hash": "d10657371bb4a3b5528c83edabfe4e7e",
+    "semantic_hash": ""
+  },
+  "public/404.html": {
+    "mtime": 1796529556.69605,
+    "seen": 1796529560.912722,
+    "ast_hash": "af3f412fd2097e8a6fc07323807885b5",
+    "semantic_hash": ""
+  },
+  "public/fonts/OFL.txt": {
+    "mtime": 1796471163.6252828,
+    "seen": 1796529370.9836822,
+    "ast_hash": "563d13575f813953c3151e1ecce3b76f",
+    "semantic_hash": ""
+  },
+  "public/index.html": {
+    "mtime": 1796529556.6958113,
+    "seen": 1796529560.9127285,
+    "ast_hash": "0a51067ca43ae39474a7367eea04b93e",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/admin.webp": {
+    "mtime": 1796471163.6184669,
+    "seen": 1796529370.983686,
+    "ast_hash": "81b3938f30d8d0b1e9414dce076cb7db",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/approve-poster.webp": {
+    "mtime": 1796471163.6187994,
+    "seen": 1796529370.9836874,
+    "ast_hash": "66f35c389b145000ecf491d9ce428c87",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/chat.webp": {
+    "mtime": 1796471163.6187994,
+    "seen": 1796529370.9836893,
+    "ast_hash": "d2a1ade31254d0d480c1a8d70b9a53d0",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/costing.webp": {
+    "mtime": 1796471163.6187994,
+    "seen": 1796529370.9836907,
+    "ast_hash": "0861ab847844bd86d5de915fd16f0d89",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/cover-v2.webp": {
+    "mtime": 1796471809.8515143,
+    "seen": 1796529370.9836926,
+    "ast_hash": "dee55a7865afecf8a000319287f07862",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/invoice-scan-poster.webp": {
+    "mtime": 1796471163.6187994,
+    "seen": 1796529370.983694,
+    "ast_hash": "f53f0ef46e10c9e22282cc1fb3ba40e7",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/my-week.webp": {
+    "mtime": 1796471163.6187994,
+    "seen": 1796529370.983696,
+    "ast_hash": "abb85e4cfc2d95afcc6c64dcfd91fc94",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/recipe-scale-poster.webp": {
+    "mtime": 1796471163.6187994,
+    "seen": 1796529370.9836974,
+    "ast_hash": "2aa0d218fcc895718348180720e9e7d1",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/recipe.webp": {
+    "mtime": 1796471163.6187994,
+    "seen": 1796529370.983699,
+    "ast_hash": "b0ca321f95fa5b4997f28fbcef1b148e",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/recipes.webp": {
+    "mtime": 1796471163.6187994,
+    "seen": 1796529370.9837008,
+    "ast_hash": "e4c587e296be33ae5819788f482aaf2f",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/requests.webp": {
+    "mtime": 1796471163.6187994,
+    "seen": 1796529370.9837022,
+    "ast_hash": "43f3bdadfa3679c233c0e300b923d8ce",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/roster-build-poster.webp": {
+    "mtime": 1796471163.6209903,
+    "seen": 1796529370.9837039,
+    "ast_hash": "d6c02b5e1e22663eba9cea677df2036d",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/roster.webp": {
+    "mtime": 1796471163.6209903,
+    "seen": 1796529370.9837053,
+    "ast_hash": "0e2e861e8b2d1a4ecfed6cc21a288fc2",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/staff-leave-poster.webp": {
+    "mtime": 1796471163.6209903,
+    "seen": 1796529370.9837072,
+    "ast_hash": "037c480f48f60c2a7bdf12e330e32643",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/approve.mp4": {
+    "mtime": 1796471163.6187994,
+    "seen": 1796529370.9837086,
+    "ast_hash": "9e48629ad24abd1af2ec3a62c8c3506e",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/invoice-scan.mp4": {
+    "mtime": 1796471163.6187994,
+    "seen": 1796529370.9837105,
+    "ast_hash": "812862443fa609952a03234d8aa731cb",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/recipe-scale.mp4": {
+    "mtime": 1796471163.6187994,
+    "seen": 1796529370.9837127,
+    "ast_hash": "cf60a1d14dbfec00e40d72108a92a5af",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/roster-build.mp4": {
+    "mtime": 1796471163.6209903,
+    "seen": 1796529370.9837143,
+    "ast_hash": "0193b74f0dbebafcf3932bf0c95addaf",
+    "semantic_hash": ""
+  },
+  "public/assets/work/sambal/2026-12/staff-leave.mp4": {
+    "mtime": 1796471163.6209903,
+    "seen": 1796529370.9837158,
+    "ast_hash": "2da3380ba00adeabfe85d7cf3c698cf6",
+    "semantic_hash": ""
+  },
+  "public/assets/icons/apple-touch-icon.png": {
+    "mtime": 1796529547.4795964,
+    "seen": 1796529560.9127321,
+    "ast_hash": "5902a7d5ea1e1b8c616b308765a4625e",
+    "semantic_hash": ""
+  },
+  "public/favicon.svg": {
+    "mtime": 1796529547.3442168,
+    "seen": 1796529560.9127696,
+    "ast_hash": "ad6408a59a87e740ae7034e73a222b9c",
+    "semantic_hash": ""
   }
 }

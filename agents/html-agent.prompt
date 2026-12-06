@@ -15,8 +15,13 @@ public/css/fonts.css
 public/js/main.js
 public/_headers
 public/_redirects
+public/404.html
+public/favicon.svg
+public/favicon.ico
+public/assets/icons/apple-touch-icon.png
 wrangler.toml
 .gitignore
+email-signature.html   ← repo root, NOT deployed (Thunderbird HTML signature)
 ```
 
 Only `public/` is deployed (`pages_build_output_dir = "public"`). Never put docs, prompts,
